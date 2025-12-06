@@ -2,6 +2,8 @@
 
 Packs are pre-made bundles of templates and libraries. Import them directly from the app—no manual copying required.
 
+> Note: ProjectHub now sources templates and libraries from packs by default. The legacy `~/.projecthub/templates` and `~/.projecthub/libraries` folders are not required.
+
 ## Import a pack from the UI (recommended)
 1) Open ProjectHub → Settings → **Packs** tab.
 2) Click **Import pack**.
