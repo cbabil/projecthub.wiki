@@ -1,31 +1,54 @@
-# Using Packs (projecthub-packs)
+# Install Template Packs
 
-Packs are pre-made bundles of templates and libraries. Import them directly from the app—no manual copying required.
+Packs are bundles of templates and libraries you can install directly from the app. They're the fastest way to add new project starters to ProjectHub.
 
-> Note: ProjectHub now sources templates and libraries from packs by default. The legacy `~/.projecthub/templates` and `~/.projecthub/libraries` folders are not required.
+## Install a pack
 
-## Import a pack from the UI (recommended)
-1) Open ProjectHub → Settings → **Packs** tab.
-2) Click **Import pack**.
-3) Select the pack folder (example: `projecthub-packs/packs/react-pack`).
-4) Confirm. Templates and libraries from the pack will appear automatically in the wizard and list pages.
+1. Open **Settings** → **Packs**.
+2. Browse the available packs (fetched automatically from GitHub).
+3. Click the **download icon** next to a pack to install it.
+4. Confirm the installation prompt.
 
-## Getting the packs repo (if needed)
-If you don’t have it locally:
-```bash
-git clone https://github.com/<your-org>/projecthub-packs.git
+Once installed, the pack's templates and libraries appear in the project wizard.
+
+## Check for updates
+
+The **Version** column shows the latest available version. If your installed version is older, the version number turns amber—click the download icon to update.
+
+## Remove a pack
+
+Click the **trash icon** next to an installed pack. This removes the pack folder from your computer.
+
+## Refresh the list
+
+Click **Refresh** to fetch the latest packs from the repository.
+
+## Available packs
+
+The official repository includes:
+
+- **react-pack** – React templates (gitignore, workspace configs)
+- **python-pack** – Python project starters
+
+More packs may be available depending on your configured repository.
+
+## Troubleshooting
+
+### "Cannot fetch packs (GitHub rate limit)"
+GitHub limits how often you can fetch without authentication. Wait a few minutes and try again.
+
+### Pack not showing after install
+Click **Refresh** in the Packs tab, or restart the app to reload templates.
+
+## Use a different pack source
+
+By default, packs come from the official GitHub releases. To use your own repository:
+
+1. Open `~/.projecthub/settings.local.json`.
+2. Set `packsRepoUrl` to your repository URL:
+
+```json
+{
+  "packsRepoUrl": "https://github.com/your-org/your-packs/releases/latest"
+}
 ```
-Then import packs via the UI as above.
-
-## What’s inside a pack?
-- `metadata.yaml` describes the pack (name, version, contents).
-- `templates/` contains templates/workspaces.
-- `libraries/` (optional) contains library files.
-
-## Available packs (in the repo)
-- **react-pack**: React-focused assets (`react-gitignore`, `react-workspace`).
-- **python-pack**: Python-focused assets.
-
-## Tips
-- Re-import a pack after updates to get new content.
-- Keep packs intact; import the whole folder so dependencies stay together.

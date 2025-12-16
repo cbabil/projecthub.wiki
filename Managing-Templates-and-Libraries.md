@@ -1,20 +1,44 @@
 # Managing Templates and Libraries
 
-ProjectHub gets templates and libraries from “packs.” Add or update content by importing a pack from the Settings → Packs tab (no manual file copying needed).
+Templates and libraries come from packs. The easiest way to add new ones is to install a pack from **Settings** → **Packs**.
 
-## Where they live
-- Templates: `~/.projecthub/templates/`
-- Libraries: `~/.projecthub/libraries/`
+## View your templates
 
-## Add templates/libraries from a pack (only supported way)
-1) Open ProjectHub → Settings → Packs tab.
-2) Choose **Import pack** and select the pack folder (e.g., `projecthub-packs/packs/react-pack`).
-3) Confirm; templates and libraries inside the pack appear automatically in the Templates/Libraries pages and wizard.
+Click **Templates** in the sidebar to see all available templates. Each template shows:
 
-## Edit or delete
-- Use the Templates or Libraries page: select a row and choose edit/delete.
-- Deleting in the app removes the file from `~/.projecthub/...` after confirmation.
+- Name and description
+- Category (if set)
+- Source pack
 
-## Tips
-- Use pack imports only; avoid manual edits in `~/.projecthub`.
-- If something doesn’t appear, re-import the pack from Settings → Packs.
+Use the search box to filter by name.
+
+## View your libraries
+
+Click **Libraries** in the sidebar. Libraries work the same way as templates—they're reusable code or config files you can include in projects.
+
+## Add more templates or libraries
+
+Install a pack:
+
+1. Go to **Settings** → **Packs**.
+2. Click the download icon next to a pack.
+
+The pack's templates and libraries appear automatically.
+
+## Edit a template or library
+
+1. Select it in the list.
+2. Click **Edit** to modify its details.
+
+> **Note:** Editing changes the local copy. Updates from the pack source won't overwrite your changes unless you reinstall the pack.
+
+## Delete a template or library
+
+Click the **trash icon** on the row. This removes the file from `~/.projecthub` after you confirm.
+
+## Where files are stored
+
+- Templates: `~/.projecthub/packs/[pack-name]/templates/`
+- Libraries: `~/.projecthub/packs/[pack-name]/libraries/`
+
+You can browse these folders directly, but it's better to manage everything through the app.

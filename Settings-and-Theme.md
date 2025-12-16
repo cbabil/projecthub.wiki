@@ -1,32 +1,46 @@
 # Settings and Theme
 
-Find **Settings** in the sidebar or top menu (depending on layout).
+Customize how ProjectHub looks and works. Click the **gear icon** in the sidebar to open Settings.
 
-## Theme & Accent
-- Toggle dark theme (default) and pick an accent color.
+## General tab
 
-## Line Limits
-- Enable/disable line-limit hints for long content.
+### Theme
 
-## Open Data Folder
-- Quick link to open `~/.projecthub` in your file manager to inspect templates, libraries, or settings.
+Switch between **dark** and **light** mode. Dark mode is the default.
 
-Changes save immediately in `~/.projecthub/settings.local.json`.
+### Accent color
 
-## Logging / Trace Levels
+Pick an accent color to personalize buttons, links, and highlights throughout the app.
 
-Control log verbosity via the `trace` field in `~/.projecthub/settings.local.json`:
+### Line limits
 
-- `debug` – most verbose; also sets `DEBUG=1` for extra internal logs
-- `info` – default
-- `warn`
-- `error`
-- `critical`
+Toggle line-limit hints on or off. When enabled, long content shows a visual indicator.
 
-Example snippet:
+### Open data folder
+
+Click to open your `~/.projecthub` folder in Finder (macOS) or File Explorer (Windows). Handy for inspecting templates, libraries, or settings files directly.
+
+## Packs tab
+
+Browse, install, and remove template packs. See [[Using-Packs]] for details.
+
+## Where settings are stored
+
+All settings save automatically to `~/.projecthub/settings.local.json`. You can edit this file directly if you prefer.
+
+## Advanced: Log verbosity
+
+Control how much detail appears in logs by editing `settings.local.json`:
 
 ```json
 {
   "trace": "info"
 }
 ```
+
+Options (from most to least verbose):
+- `debug` – Maximum detail
+- `info` – Default
+- `warn` – Warnings only
+- `error` – Errors only
+- `critical` – Critical errors only

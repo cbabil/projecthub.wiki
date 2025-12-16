@@ -1,29 +1,55 @@
 # Install and Launch
 
-## Requirements
-- macOS, Windows, or Linux
-- Node 18+ and Yarn Classic (for first-time setup)
+## Download the app
 
-## First-time setup
-1) Open a terminal and go to the repo folder: `cd projecthub`
-2) Activate the bundled virtual environment: `source ../reactvenv/bin/activate`
-3) Install dependencies: `yarn install`
+Download the latest release for your platform:
 
-You only need to install once. Next time, just activate the virtualenv and launch.
+- **macOS**: `ProjectHub-x.x.x.dmg`
+- **Windows**: `ProjectHub-Setup-x.x.x.exe`
+- **Linux**: `ProjectHub-x.x.x.AppImage`
 
-## Start the app (development build)
+Open the installer and follow the prompts. Once installed, launch ProjectHub from your applications folder.
+
+## First launch
+
+When you open ProjectHub for the first time:
+
+1. The app creates a data folder at `~/.projecthub` to store your templates, libraries, and projects.
+2. The dashboard shows your recent projects (empty on first run).
+3. Head to **Settings** → **Packs** to install template packs and get started.
+
+## Quit the app
+
+Close the window or press `Ctrl+Q` (Windows/Linux) or `Cmd+Q` (macOS).
+
+---
+
+## Run from source (developers)
+
+If you're running ProjectHub from source code instead of a packaged app:
+
+**Requirements:**
+- Node.js 18 or later
+- Yarn Classic
+
+**Setup:**
+
 ```bash
 cd projecthub
-source ../reactvenv/bin/activate
+yarn install
+```
+
+**Launch:**
+
+```bash
 yarn dev
 ```
-The ProjectHub window opens. Leave the terminal running while you use the app.
 
-## Update to latest (pull + reinstall if deps changed)
+The ProjectHub window opens. Keep the terminal running while you use the app.
+
+**Update to latest:**
+
 ```bash
 git pull
 yarn install
 ```
-
-## Quit
-- Use the window close button, or `Ctrl/Cmd+Q`.

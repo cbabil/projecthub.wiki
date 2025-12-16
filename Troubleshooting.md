@@ -1,20 +1,50 @@
 # Troubleshooting
 
-## I don’t see my new template/library
-- Check the JSON file in `~/.projecthub/templates` or `~/.projecthub/libraries` is valid.
-- Make sure the file name ends with `.json` and is readable.
-- Close and reopen ProjectHub (or refresh the page) to reload.
+## Templates or libraries don't appear
 
-## The wizard won’t create my project
-- Verify the destination folder is writable.
-- Ensure selected templates/libraries exist and are valid JSON.
+**Check the pack is installed:**
+1. Go to **Settings** → **Packs**.
+2. Look for the pack in the **Installed** column.
+3. If not installed, click the download icon.
 
-## The app won’t start
-- Make sure you ran from the setup steps: `source ../reactvenv/bin/activate` then `yarn dev` inside the `projecthub` folder.
+**Refresh the list:**
+Click **Refresh** in the Packs tab, or restart the app.
+
+## The wizard won't create my project
+
+**Check the destination folder:**
+- Make sure the folder exists and you have write permission.
+- Try picking a different location.
+
+**Check your selections:**
+- Ensure at least one template is selected in Step 2.
+
+## The app won't start
+
+**If using the packaged app:**
+- Try reinstalling from the latest release.
+- Check your system meets the requirements (macOS, Windows, or Linux).
+
+**If running from source:**
+- Make sure you ran `yarn install` first.
+- Run `yarn dev` from inside the `projecthub` folder.
+- Check the terminal for error messages.
+
+## "Cannot fetch packs" error
+
+This usually means GitHub's rate limit. Wait a few minutes and try again, or use a local pack source.
 
 ## I deleted something by mistake
-- There is no undo. Restore from a backup of `~/.projecthub` if available.
 
-## Still stuck?
-- Check the terminal running `yarn dev` for error messages.
-- Inspect JSON files under `~/.projecthub` for typos.
+ProjectHub doesn't have undo. Your options:
+
+- Restore from a backup of `~/.projecthub`
+- Recreate the project using the wizard
+
+## Something else is broken
+
+1. Check the terminal (if running from source) for error messages.
+2. Look in `~/.projecthub` for any corrupted JSON files.
+3. Try restarting the app.
+
+Still stuck? Check the project's GitHub issues for known problems.
