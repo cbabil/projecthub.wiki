@@ -43,5 +43,15 @@ If you need to recover something, restore from a backup of your `~/.projecthub` 
 
 Yes. Create a pack with your templates and either:
 
-- Host it on GitHub and point `packsRepoUrl` to your releases
-- Place the pack folder directly in `~/.projecthub/packs/`
+- **Add a custom marketplace:** Host your packs on GitHub, then add the marketplace in **Settings** → **Packs** using `owner/repo` format
+- **Manual install:** Place the pack folder directly in `~/.projecthub/packs/`
+
+See [[Using-Packs|Using Packs]] for full marketplace instructions.
+
+## Can I add packs from multiple sources?
+
+Yes. ProjectHub supports multiple marketplaces. The official marketplace is always available, and you can add custom marketplaces for team or community packs. Each pack shows its source in the **Source** column.
+
+## What happens if a marketplace is unavailable?
+
+If one marketplace fails to load (e.g., GitHub rate limit), other marketplaces continue working normally. You'll see an error message under the affected marketplace.

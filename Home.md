@@ -6,7 +6,7 @@ ProjectHub helps you spin up new projects from reusable templates—right from y
 
 1. **[[Install-and-Launch|Install and launch ProjectHub]]**
 2. **[[Project-Wizard-Guide|Create your first project]]** using the wizard
-3. **[[Using-Packs|Install template packs]]** to expand your options
+3. **[[Using-Packs|Install packs from marketplaces]]** to expand your options
 
 ## Learn more
 
