@@ -20,6 +20,30 @@ Shared across Projects, Templates, and Libraries pages:
 - Pagination controls
 - Row actions (edit, delete, view)
 
+## AI components
+
+### AIChat
+Slide-out chat panel for AI interactions:
+- Fixed position on right side (`w-96`)
+- Provider selector in header
+- Streaming response display
+- Action buttons for save/create when template detected
+
+### AISetupWizard
+First-use modal for provider configuration:
+- Provider selection (radio buttons)
+- API key input with test button
+- Contextual help links
+- Connection validation before save
+
+### AIContext
+React context managing AI state:
+- `messages` – Conversation history
+- `streaming` – Whether response is in progress
+- `streamContent` – Real-time streaming content
+- `sendMessage()` – Send user message
+- `testConnection()` – Validate provider config
+
 ## Wizard flow
 
 The **New Project** wizard uses a multi-step pattern:

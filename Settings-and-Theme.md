@@ -24,6 +24,32 @@ Click to open your `~/.projecthub` folder in Finder (macOS) or File Explorer (Wi
 
 The current ProjectHub version is displayed at the bottom of the General tab.
 
+## AI tab
+
+Configure AI providers for template generation:
+
+### Provider selection
+
+Choose your active AI provider:
+- **Anthropic** – Claude models (claude-sonnet-4-20250514, claude-3-haiku, etc.)
+- **OpenAI** – GPT-4 and GPT-4o models
+- **Ollama** – Local models (llama3, codellama, etc.)
+
+### API keys
+
+Enter your API key for Anthropic or OpenAI. Keys are encrypted using Electron's safeStorage before being stored.
+
+- Click **Test** to verify your key works
+- Click **Show/Hide** to toggle key visibility
+
+### Ollama configuration
+
+For local AI with Ollama:
+- **Endpoint** – Default is `http://localhost:11434`
+- **Model** – Select from installed models (click Refresh to update list)
+
+See [[AI-Templates]] for full details on using AI features.
+
 ## Marketplace tab
 
 Configure **marketplace sources** for packs:

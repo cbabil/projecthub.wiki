@@ -10,6 +10,7 @@ ProjectHub helps you spin up new projects from reusable templates—right from y
 
 ## Learn more
 
+- [[AI-Templates|Generate templates with AI]]
 - [[Managing-Templates-and-Libraries|Manage templates and libraries]]
 - [[Working-with-Projects|View and organize your projects]]
 - [[Settings-and-Theme|Customize appearance and settings]]
